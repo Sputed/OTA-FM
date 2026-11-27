@@ -1,0 +1,5 @@
+numpy
+scipy
+pyrtlsdr      # only for listen / scan
+sounddevice   # only for live audio playback
+# plus ffmpeg on PATH; SoapySDR + device module only for --sink soapy
