@@ -1,4 +1,4 @@
-# ota-fm: a complete FM broadcast toolkit in Python
+# OTA-FM: a complete FM broadcast toolkit in Python
 
 * `ota_fm.py`        receiver and tools: RTL-SDR `listen` / `scan`, `demod`, link-quality `demo`
 * `ota_mpx.py`       stereo multiplex (pilot + L-R) and RDS encoder, plus decoders
@@ -27,4 +27,4 @@ Playlist items: files, folders, `http(s)://` stream URLs, `line:` (sound-card in
 ## Transmitting
     python ota_broadcast.py run stations.json --sink soapy --device driver=hackrf --tx-gain 0 --licensed
 Only with a licence and an assigned frequency for every channel, into a dummy load or shielded cable unless your
-licence allows an antenna. Unlicensed transmitters interfere with emergency and aviation radio.
+licence allows an antenna. Unlicensed transmitters interfere with emergency and aviation radio. - Claude
